@@ -42,3 +42,6 @@ Publish the website in the given URL.
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
+
+
+<img width="1598" height="847" alt="Screenshot 2026-12-02 173720" src="https://github.com/user-attachments/assets/374999c7-e07e-4694-8a2d-9d7ffa7944f7" />
