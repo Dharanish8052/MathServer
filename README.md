@@ -137,14 +137,13 @@ urlpatterns = [
 ```
 
 ## SERVER SIDE PROCESSING:
-
+![alt text](<Screenshot 2026-12-04 094924.png>)
 
 ## HOMEPAGE:
 ![![alt text](image-1.png)](image.png)
-![alt text](<Screenshot 2026-12-04 094924.png>)
+
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
 
 
-<img width="1598" height="847" alt="Screenshot 2026-12-02 173720" src="https://github.com/user-attachments/assets/374999c7-e07e-4694-8a2d-9d7ffa7944f7" />
