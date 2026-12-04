@@ -140,7 +140,7 @@ urlpatterns = [
 ![alt text](<Screenshot 2026-12-04 094924.png>)
 
 ## HOMEPAGE:
-![![alt text](image-1.png)](image.png)
+![alt text](image.png)
 
 
 ## RESULT:
